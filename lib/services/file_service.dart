@@ -18,7 +18,7 @@ class FileService {
   }
 
   static Future<List<File>> pickImages() async {
-    final result = await FilePicker.platform.pickFiles(
+    final result = await FilePicker.pickFiles(
       type: FileType.image,
       allowMultiple: true,
     );
@@ -27,7 +27,7 @@ class FileService {
   }
 
   static Future<File?> pickSinglePdf() async {
-    final result = await FilePicker.platform.pickFiles(
+    final result = await FilePicker.pickFiles(
       type: FileType.custom,
       allowedExtensions: ['pdf'],
     );
@@ -36,7 +36,7 @@ class FileService {
   }
 
   static Future<List<File>> pickMultiplePdfs() async {
-    final result = await FilePicker.platform.pickFiles(
+    final result = await FilePicker.pickFiles(
       type: FileType.custom,
       allowedExtensions: ['pdf'],
       allowMultiple: true,

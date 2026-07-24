@@ -31,15 +31,15 @@ dependencies:
   flutter:
     sdk: flutter
 
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  file_picker: 11.0.2
+
+  file_picker: ^12.0.0-beta.7
   path_provider: ^2.1.6
-  share_plus: ^13.2.0
+  share_plus: ^13.3.0
   open_filex: ^4.7.0
-  syncfusion_flutter_pdf: ^33.2.15
-  syncfusion_flutter_pdfviewer: ^33.2.15
+
+  syncfusion_flutter_pdf: ^34.1.32
+  syncfusion_flutter_pdfviewer: ^34.1.32
 
 dev_dependencies:
   flutter_test:
@@ -62,8 +62,7 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
-dependency_overrides:
-  win32: ^6.0.1
+
 
   # To add assets to your application, add an assets section, like this:
   # assets:
@@ -95,3 +94,4 @@ dependency_overrides:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
